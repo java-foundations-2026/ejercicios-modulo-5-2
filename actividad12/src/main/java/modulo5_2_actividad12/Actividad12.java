@@ -4,5 +4,17 @@ public class Actividad12 {
   public static void main(String[] args) {
     int grade = 82;
     // TODO: clasifica la nota.
+    if (grade > 90) {
+    	System.out.println("Excelent");
+    }
+    else if (grade > 80) {
+    	System.out.println("Good");
+    }
+    else if (grade > 70) {
+    	System.out.println("Ok");
+    }
+    else {
+    	System.out.println("Not good");
+    }
   }
 }

@@ -5,6 +5,8 @@ public class Actividad09 {
     double price = 12.0;
     int rating = 5;
     // TODO: decide si interesa.
-    if (price < 15 && rating > 4)
+    if (price < 15 && rating > 4) {
+    	System.out.println("Me interesa ver la película");
+    }
   }
 }
