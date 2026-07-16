@@ -6,6 +6,11 @@ public class Actividad08 {
     int numberDaysAbsent = 1;
     boolean madeFreeTutor = grade >= 88;
     // TODO: decide si recibe tutoría.
-    
-  }
+    boolean recibeTutoria;
+    if (recibeTutoria = madeFreeTutor || !(numberDaysAbsent >= 2)) {
+    	System.out.println("Free tutoring: " + recibeTutoria);
+    }else {
+    	System.out.println("Free tutoring: " + recibeTutoria);
+    }
+}
 }
