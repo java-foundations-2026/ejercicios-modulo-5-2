@@ -5,5 +5,13 @@ public class Actividad15 {
     String tvType = "color";
     int size = 14;
     // TODO: calcula el descuento.
+    
+    if(tvType == "color") {
+    	if(size >12) {
+    		System.out.println("Descuento: 8");
+    	}else {
+    		System.out.println("Descuento: 10");
+    	}
+    }
   }
 }

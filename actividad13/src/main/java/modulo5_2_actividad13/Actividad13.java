@@ -6,5 +6,13 @@ public class Actividad13 {
     double cartTotal = 45.0;
     boolean shippingBlocked = false;
     // TODO: valida la compra.
+    
+    if( cartTotal >= 45) {
+    	if(shippingBlocked == false) {
+    		System.out.println("Compra permitida: " + hasAccount);
+    	}else {
+    		System.out.println("Compra no permitida.");
+    	}
+    }
   }
 }
