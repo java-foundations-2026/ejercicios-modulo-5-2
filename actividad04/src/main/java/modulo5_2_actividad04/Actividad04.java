@@ -4,9 +4,11 @@ public class Actividad04 {
   public static void main(String[] args) {
     int grade = 90;
     int numberDaysAbsent = 2;
-    if (grade >= 88 || numberDaysAbsent == 0) {
+    
+    if (grade >= 88 && numberDaysAbsent == 0) {
       System.out.println("You qualify");
-    } else {
+    } 
+    else {
       System.out.println("You do not qualify");
     }
   }

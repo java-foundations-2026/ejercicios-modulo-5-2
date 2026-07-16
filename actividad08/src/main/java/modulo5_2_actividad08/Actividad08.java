@@ -4,7 +4,8 @@ public class Actividad08 {
   public static void main(String[] args) {
     int grade = 70;
     int numberDaysAbsent = 1;
-    boolean madeFreeTutor = grade >= 88;
+    boolean madeFreeTutor = grade >= 88 && numberDaysAbsent < 2;
     // TODO: decide si recibe tutoría.
+    System.out.println("Free tutoring: " + !madeFreeTutor);
   }
 }

@@ -5,5 +5,6 @@ public class Actividad09 {
     double price = 12.0;
     int rating = 5;
     // TODO: decide si interesa.
+    if (price < 15 && rating > 4)
   }
 }

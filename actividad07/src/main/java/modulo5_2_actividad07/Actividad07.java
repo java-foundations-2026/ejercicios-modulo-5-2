@@ -5,5 +5,9 @@ public class Actividad07 {
     int grade = 65;
     int numberDaysAbsent = 2;
     // TODO: comprueba los requisitos.
+    if (grade >= 60 || numberDaysAbsent < 3) {
+    	System.out.println("You qualify for a sports team");
+    }
+    
   }
 }
