@@ -6,5 +6,6 @@ public class Actividad08 {
     int numberDaysAbsent = 1;
     boolean madeFreeTutor = grade >= 88;
     // TODO: decide si recibe tutoría.
+    
   }
 }

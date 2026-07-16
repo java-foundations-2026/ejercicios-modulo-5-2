@@ -5,5 +5,10 @@ public class Actividad06 {
     int grade = 92;
     int numberDaysAbsent = 0;
     // TODO: comprueba la beca.
+    if (grade >80 && numberDaysAbsent <5) {
+    	System.out.println("You qualify for the scholarship");
+    }else {
+    	System.out.println("You´re not qualify for the scholarship");
+    }
   }
 }

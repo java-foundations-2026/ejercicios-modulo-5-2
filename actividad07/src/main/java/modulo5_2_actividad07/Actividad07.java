@@ -5,5 +5,11 @@ public class Actividad07 {
     int grade = 65;
     int numberDaysAbsent = 2;
     // TODO: comprueba los requisitos.
+    if (grade >80 || numberDaysAbsent <5) {
+    	System.out.println("You qualify for the scholarship");
+    }else {
+    	System.out.println("You´re not qualify for the scholarship");
+    }
+    
   }
 }
